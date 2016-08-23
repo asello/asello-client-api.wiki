@@ -2,7 +2,7 @@
 
 ## url
 
-Create a invoice (JSON) and call the url 
+Create a invoice (JSON) and call the url (HTTP-GET)
 
 https://kassa.asello.at/#/create?data=[invoice_as_JSON_base64]&access_token=123&action=print
 

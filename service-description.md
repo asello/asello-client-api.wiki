@@ -18,7 +18,7 @@ url parameter:
   * download-pdf-a4: PDF A4 Rechnung
   * download-pdf-bon: PDF 80mm BON Rechnung
 
-## invoice object
+## object definition
 
 Example:
 ```json
@@ -49,13 +49,52 @@ Example:
 }
 ```
 
+### Invoice
 
+property | type | example
+--- | --- | ---
+items | Array<InvoiceItem> | 
+customer | Customer (optional) | 
+annotation | string (optional) | Meine Anmerkung zu dieser Rechnung
+internal_note | string (optional) | Interne Notiz zu dieser Rechnung
+discount | number (0..100) | 20
 
-VAT Codes:
-* A: 20%
-* B: 13%
-* C: 12%
-* D: 10%
-* E: 0%
-* F: 19%
-* G: 7%
+### InvoiceItem
+
+property | type | example
+--- | --- | ---
+name | string | Position 1
+description | string | Beschreibung
+netprice | string | 20.0
+vatcode | string('A', 'B', 'C', 'D', 'E') | A
+quantity | number | 2
+articlenumber | string | A001
+
+Note: If an articlennumber is specified, the other properties will be ignored.
+
+### VAT Codes
+
+code | rate 
+--- | ---
+A | 20%
+B | 13%
+C | 12%
+D | 10%
+E | 0%
+F | 19%
+G | 7%
+
+### Customer
+
+property | type | example
+--- | --- | ---
+salutation | string('Mister', 'Miss', 'Company') | Mister
+name | string | Mustermann
+firstname | string | Max
+attention | string | z.H. Frau Müller
+street | string | Straße 12
+zip | string | 1234
+city | string | Musterstadt
+customerid | string | K001
+
+Note: If an customerid is specified, the other properties will be ignored.

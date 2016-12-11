@@ -1,4 +1,4 @@
-# asello client api web service description
+# asello client api service description
 
 ## url
 
@@ -48,6 +48,8 @@ Example:
     "discount": 20.0
 }
 ```
+
+
 
 VAT Codes:
 * A: 20%

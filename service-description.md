@@ -32,7 +32,7 @@ Example:
         "articlenumber": "ART00001"
     }],
     "customer": {
-        "salution": "Mister",
+        "salutation": "Mister",
         "name": "Müller",
         "firstname": "Max",
         "street": "Straße 12",
@@ -70,7 +70,7 @@ vatcode | string('A', 'B', 'C', 'D', 'E') | A
 quantity | number | 2
 articlenumber | string | A001
 
-Note: If an articlennumber is specified, the other properties will be ignored.
+Note: If an articlennumber is specified, the other properties are ignored expect for quantity.
 
 ### VAT Codes
 
@@ -92,9 +92,13 @@ salutation | string('Mister', 'Miss', 'Company') | Mister
 name | string | Mustermann
 firstname | string | Max
 attention | string | z.H. Frau Müller
+uid | string | ATU1234567
 street | string | Straße 12
 zip | string | 1234
 city | string | Musterstadt
 customerid | string | K001
+phone | string | 012345566
+email | string | max@example.com
 
 Note: If an customerid is specified, the other properties will be ignored.
+Note: attention and uid are only available if salutation = 'Comany'

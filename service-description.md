@@ -45,7 +45,9 @@ Example:
     },
     "annotation": "Meine Anmerkung auf dieser Rechnung",
     "internal_note": "Meine interne Notiz zu dieser Rechnung",
-    "discount": 20.0
+    "discount": 20.0,
+    "type": "Invoice",
+    "payment_type": "Cash"
 }
 ```
 
@@ -57,7 +59,9 @@ items | Array<InvoiceItem> |
 customer | Customer (optional) | 
 annotation | string (optional) | Meine Anmerkung zu dieser Rechnung
 internal_note | string (optional) | Interne Notiz zu dieser Rechnung
-discount | number (0..100) | 20
+discount | number (0..100) (optional) | 20
+type| string["Invoice", "OnAccount", "Offer", "DeliveryNote"] (optional) | 20
+payment_type| string["Cash", "CreditCard", "CashCard"] (optional) | 20
 
 ### InvoiceItem
 

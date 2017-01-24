@@ -60,8 +60,8 @@ customer | Customer (optional) |
 annotation | string (optional) | Meine Anmerkung zu dieser Rechnung
 internal_note | string (optional) | Interne Notiz zu dieser Rechnung
 discount | number (0..100) (optional) | 20
-type| string["Invoice", "OnAccount", "Offer", "DeliveryNote"] (optional) | 20
-payment_type| string["Cash", "CreditCard", "CashCard"] (optional) | 20
+type| string["Invoice", "OnAccount", "Offer", "DeliveryNote"] (optional) | "Invoice"
+payment_type| string["Cash", "CreditCard", "CashCard"] (optional) | "Cash"
 
 ### InvoiceItem
 

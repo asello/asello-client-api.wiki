@@ -47,7 +47,8 @@ Example:
     "internal_note": "Meine interne Notiz zu dieser Rechnung",
     "discount": 20.0,
     "type": "Invoice",
-    "payment_type": "Cash"
+    "payment_type": "Cash",
+    "reference": "REFERENZ000001"
 }
 ```
 
@@ -57,11 +58,12 @@ property | type | example
 --- | --- | ---
 items | Array<InvoiceItem> | 
 customer | Customer (optional) | 
-annotation | string (optional) | Meine Anmerkung zu dieser Rechnung
-internal_note | string (optional) | Interne Notiz zu dieser Rechnung
+annotation | string (optional) | "Meine Anmerkung zu dieser Rechnung"
+internal_note | string (optional) | "Interne Notiz zu dieser Rechnung"
 discount | number (0..100) (optional) | 20
 type| string["Invoice", "OnAccount", "Offer", "DeliveryNote"] (optional) | "Invoice"
 payment_type| string["Cash", "CreditCard", "CashCard"] (optional) | "Cash"
+reference | string (optional) | "REFERENZ000001"
 
 ### InvoiceItem
 
@@ -74,7 +76,7 @@ vatcode | string('A', 'B', 'C', 'D', 'E') | A
 quantity | number | 2
 articlenumber | string | A001
 
-Note: If an articlennumber is specified, the other properties are ignored expect for quantity.
+Note: If an articlennumber is specified, the name and description are appended to the existing name and description of the product.
 
 ### VAT Codes
 

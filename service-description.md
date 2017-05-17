@@ -1,7 +1,4 @@
-# asello client api service description
-
-## url
-
+# create invoice
 Create a invoice (JSON) and call the url (HTTP-GET)
 
 https://kassa.asello.at/#/create?data=[invoice_as_JSON_base64]&access_token=123&action=print&printer=download-pdf-a4
@@ -19,6 +16,5 @@ url parameter:
   * download-pdf-bon: PDF 80mm BON Rechnung
 * autologoff: log off after invoice creation
 
-## object definition
-
+Body: 
 https://github.com/asello/asello-client-api/wiki/create-invoice-object-definition

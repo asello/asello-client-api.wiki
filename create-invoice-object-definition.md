@@ -1,3 +1,5 @@
+# Request
+
 Example:
 ```json
 {
@@ -54,7 +56,7 @@ vatcode | string('A', 'B', 'C', 'D', 'E') | A
 quantity | number | 2
 articlenumber | string | A001
 
-Note: If an articlennumber is specified, the name and description are appended to the existing name and description of the product.
+**Note:** If an articlennumber is specified, the name and description are appended to the existing name and description of the product.
 
 ### VAT Codes
 
@@ -84,6 +86,22 @@ customerid | string | K001
 phone | string | 012345566
 email | string | max@example.com
 
-Note: If an customerid is specified, the other properties will be ignored.
-Note: attention and uid are only available if salutation = 'Comany'
+**Note:** If an customerid is specified, the other properties will be ignored.
+**Note:** attention and uid are only available if salutation = 'Comany'
 
+# Response
+
+Example:
+```javascript
+{
+    id: 1234,
+    number: ’R0000001’,
+    status: ’created’
+}
+```
+
+Name|Type|Example|
+---|---|---|
+id|```Number (long)```|```1234```|
+number|```String```|```"R0000001"```|
+status|```String("created", "canceled")```|```"created"```|

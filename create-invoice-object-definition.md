@@ -86,3 +86,4 @@ email | string | max@example.com
 
 Note: If an customerid is specified, the other properties will be ignored.
 Note: attention and uid are only available if salutation = 'Comany'
+

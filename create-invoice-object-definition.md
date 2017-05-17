@@ -1,7 +1,7 @@
 # Request
 
 Example:
-```json
+```javascript
 {
     "items": [{
         "name": "Produkt 1",
@@ -36,29 +36,29 @@ Example:
 
 property | type | example
 --- | --- | ---
-items | Array<InvoiceItem> | 
-customer | Customer (optional) | 
-annotation | string (optional) | "Meine Anmerkung zu dieser Rechnung"
-internal_note | string (optional) | "Interne Notiz zu dieser Rechnung"
-discount | number (0..100) (optional) | 20
-type| string["Invoice", "OnAccount", "Offer", "DeliveryNote"] (optional) | "Invoice"
-payment_type| string["Cash", "CreditCard", "CashCard"] (optional) | "Cash"
-reference | string (optional) | "REFERENZ000001"
+items | ```Array<InvoiceItem>``` | 
+customer | ```Customer``` (optional) | 
+annotation | ```string``` (optional) | ```"Meine Anmerkung zu dieser Rechnung"```
+internal_note | ```string``` (optional) | ```"Interne Notiz zu dieser Rechnung"```
+discount | ```number (0..100)``` (optional) | ```20```
+type| ```string["Invoice", "OnAccount", "Offer", "DeliveryNote"]``` (optional) | ```"Invoice"```
+payment_type| ```string["Cash", "CreditCard", "CashCard"]``` (optional) | ```"Cash"```
+reference | ```string``` (optional) | ```"REFERENZ000001"```
 
 ### InvoiceItem
 
 property | type | example
 --- | --- | ---
-name | string | Position 1
-description | string | Beschreibung
-netprice | string | 20.0
-vatcode | string('A', 'B', 'C', 'D', 'E') | A
-quantity | number | 2
-articlenumber | string | A001
+name | ```string``` | ```"Position 1"```
+description | ```string``` | ```"Beschreibung"```
+netprice | ```string``` | ```20.0```
+vatcode | ```string("A", "B", "C", "D", "E", "F", "G")```* | ```"A"```
+quantity | ```number``` | ```2```
+articlenumber | ```string``` | ```"A001"```
 
 **Note:** If an articlennumber is specified, the name and description are appended to the existing name and description of the product.
 
-### VAT Codes
+### *VAT Codes
 
 code | rate 
 --- | ---
@@ -74,19 +74,20 @@ G | 7%
 
 property | type | example
 --- | --- | ---
-salutation | string('Mister', 'Miss', 'Company') | Mister
-name | string | Mustermann
-firstname | string | Max
-attention | string | z.H. Frau Müller
-uid | string | ATU1234567
-street | string | Straße 12
-zip | string | 1234
-city | string | Musterstadt
-customerid | string | K001
-phone | string | 012345566
-email | string | max@example.com
+salutation | ```string('Mister', 'Miss', 'Company')``` | ```"Mister"```
+name | ```string``` | ```"Mustermann"```
+firstname | ```string``` | ```"Max"```
+attention | ```string``` | ```"z.H. Frau Müller"```
+uid | ```string``` | ```"ATU1234567"```
+street | ```string``` | ```"Straße 12"```
+zip | ```string``` | ```"1234"```
+city | ```string``` | ```"Musterstadt"```
+customerid | ```string``` | ```"K001"```
+phone | ```string``` | ```"012345566"```
+email | ```string``` | ```"max@example.com"```
 
 **Note:** If an customerid is specified, the other properties will be ignored.
+
 **Note:** attention and uid are only available if salutation = 'Comany'
 
 # Response

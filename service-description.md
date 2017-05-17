@@ -17,6 +17,7 @@ url parameter:
 * printer
   * download-pdf-a4: PDF A4 Rechnung
   * download-pdf-bon: PDF 80mm BON Rechnung
+* autologoff: log off after invoice creation
 
 ## object definition
 
